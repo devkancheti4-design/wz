@@ -1,0 +1,8 @@
+wz
+wza
+prove
+prove_ait
+*.o
+libbsc/
+data/
+final_*.json
